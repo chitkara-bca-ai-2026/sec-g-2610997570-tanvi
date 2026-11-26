@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .div1 p{
+            color: green;
+            border: 2px dashed black;
+        }
+        .div2 h1{
+            color: red;
+        }
+        .He1+p{
+            color: orange;
+        }
+        .He2~p{
+            color: yellow;
+        }
+        *{
+         color:pink;
+        }
+        h2{
+            font-family: Arial ;
+        }
+        .a
+        {
+            font-family: 'Times New Roman', georgia, serif;
+        }
+        #p1{
+            font-size: 40px; color: purple;
+        }
+        #p2{
+            font-size: 30px; color: brown;
+            text-align: right;
+        }
+        #p3{
+            font-size: 20px; color: black;
+            font-style: italic;
+            text-align: left;
+        }
+        #p4{
+            font-size: 100%; color: rgb(0,20,112);
+            font-weight: bold ;
+            font-style: oblique;
+            line-height: 70%;
+            text-align: center;
+            text-transform: uppercase;
+            text-decoration:underline ;
+        }
+        /* percentaage mainly use hota hai, jab humein kisi element ka size uske parent ke size ke hisaab se set karna ho.
+         em hota h jaise 1.2 em hota uska meaning h kuch to hai*/
+    </style>
+</head>
+<body>
+    <h1>Heading outside div</h1>
+    <h2 class ="a">Heading 2 outside div</h2>
+    <div class="div1">
+        <h1 class="He1">Heading Inside Div</h1>
+        <p>Paragraph Inside div</p>
+
+        <p> Paragraph   2 Inside Div</p>
+    
+    <div class="div2">
+        <h1 class="He2">Nested Heading</h1>
+        <p>Pragraph 1 Nested</p>
+        <p>Paragraph 2 Nested</p>
+    </div>
+    </div>
+    <div class="'div1">
+        <h1 class="He1">Heading</h1>
+        <h2>Heading 2</h2>
+        <p>Paragraph inside div</p>
+        <p>Paragraph 2 inside div</p>
+        <div class="div2">
+            <h1 class="He2">Nested heading</h1>
+            <h2>Nested Heading 2</h2>
+            <p>Para 1</p>
+            <p>Para 2</p>
+            </div>
+            </div>
+        </div>
+    </div>
+    <p id="p1">Paragraph outside div 1</p>
+    <p id="p2">Paragraph outside div 2</p>
+    <p id="p3">Paragraph outside div 3</p>
+    <p id="p4">Paragraph outside div 4</p>
+</body>
+</body>
+</html>

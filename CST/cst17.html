@@ -1,0 +1,29 @@
+<html lang="em">
+<head>
+    <style>
+        .div1 h1{
+            color:red;
+        }
+        .div1>p{
+            color: blue;
+        }
+        .heading1+p{
+            color:orange;
+        }
+        .heading2~p{
+            color:yellow
+        }
+    </style>
+    <body>
+        <h1>Heading1</h1>
+        <p>Paragraph1</p>
+        <div class="div1">
+            <h1 class="headineading1">Heading inside Div</h1>
+            <p>Paragraph inside Div</p>
+            <div class="div2">
+                <h1 class="heading2">Nested heading</h1>
+                <p>Nested Paragraph</p>
+            </div>
+        </div>
+    </body>
+</head>
