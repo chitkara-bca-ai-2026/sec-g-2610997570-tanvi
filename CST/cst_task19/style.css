@@ -1,0 +1,121 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eee9f5;
+    color: #302344;
+}
+
+/* Home */
+.home {
+    background-color: #302344;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home a {
+    background-color: #b99ae8;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.home a:hover {
+    background-color: white;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Services and Work */
+.services, .work, .testimonials {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid #b99ae8;
+    border-radius: 10px;
+}
+
+.box:hover {
+    background-color: #dfd1f2;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background-color: #302344;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8061aa;
+}
+
+/* Footer */
+.footer {
+    background-color: #302344;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer a {
+    color: #d5baff;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        width: 90%;
+    }
+}
